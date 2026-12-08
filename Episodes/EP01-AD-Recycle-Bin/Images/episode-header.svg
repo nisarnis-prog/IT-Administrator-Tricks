@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#082c4b"/>
+    <stop offset="1" stop-color="#075f59"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <rect x="45" y="30" width="105" height="33" rx="6" fill="#ffffff" opacity=".16"/>
+  <text x="60" y="53" font-size="18" font-weight="700" fill="white">EPISODE 01</text>
+  <text x="45" y="120" font-size="45" font-weight="700" fill="white">Active Directory Recycle Bin</text>
+  <text x="48" y="166" font-size="24" fill="#b7f7df">Recover accidentally deleted user accounts</text>
+  <text x="48" y="220" font-size="18" fill="#d1fae5">Beginner-friendly visual guide</text>
+</g>
+<g transform="translate(1010 55)" fill="none" stroke="#a7f3d0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 35H130M30 35L40 155H100L110 35M45 35V12H95V35M60 65V125M80 65V125"/>
+  <path d="M-15 90A90 90 0 0 1 135 10M135 10L110 8M135 10L132 35" stroke-width="5"/>
+</g>
+</svg>

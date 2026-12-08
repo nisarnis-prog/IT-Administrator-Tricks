@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <path d="M0 0L10 5L0 10Z" fill="#dc2626"/>
+  </marker>
+  <filter id="shadow">
+    <feDropShadow dx="0" dy="5" stdDeviation="8" flood-opacity=".15"/>
+  </filter>
+</defs>
+<rect width="1200" height="720" rx="16" fill="#eaf1f8"/>
+<rect width="1200" height="88" rx="16" fill="#102d4d"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="35" y="54" font-size="29" font-weight="700" fill="#ffffff">Recover the deleted account</text>
+  <rect x="30" y="110" width="1140" height="500" rx="5" fill="#ffffff" filter="url(#shadow)"/>
+  <rect x="30" y="110" width="1140" height="34" fill="#f4f4f4"/>
+<text x="45" y="133" font-size="16" fill="#222">Active Directory Administrative Center</text>
+<rect x="30" y="144" width="1140" height="53" fill="#414141"/>
+<circle cx="55" cy="170" r="15" fill="#656565" stroke="#ddd"/>
+<text x="48" y="177" font-size="21" fill="white">&#8592;</text>
+<circle cx="91" cy="170" r="15" fill="#656565" stroke="#ddd"/>
+<text x="84" y="177" font-size="21" fill="white">&#8594;</text>
+<text x="130" y="177" font-size="17" fill="white">contoso (local)</text>
+<text x="1000" y="177" font-size="16" fill="white">Manage</text>
+<text x="1090" y="177" font-size="16" fill="white">Help</text>
+<rect x="30" y="197" width="245" height="413" fill="#f1f1f1"/>
+<rect x="30" y="238" width="245" height="35" fill="#d6e8fa"/>
+<g font-size="17" fill="#333">
+<text x="48" y="222">Overview</text>
+<text x="48" y="261">contoso (local)</text>
+<text x="70" y="299">Builtin</text>
+<text x="70" y="337">Computers</text>
+<text x="70" y="375">Domain Controllers</text>
+<text x="70" y="413">Employees</text>
+<text x="70" y="451">Users</text>
+</g>
+<g fill="#d5b34b">
+<rect x="48" y="286" width="15" height="12"/>
+<rect x="48" y="324" width="15" height="12"/>
+<rect x="48" y="362" width="15" height="12"/>
+<rect x="48" y="400" width="15" height="12"/>
+<rect x="48" y="438" width="15" height="12"/>
+</g>
+<rect x="925" y="197" width="245" height="413" fill="#f5f5f5"/>
+<path d="M275 197V610M925 197V610" stroke="#c7c7c7"/>
+<text x="945" y="225" font-size="19" font-weight="600" fill="#333">Tasks</text><rect x="38" y="535" width="228" height="35" fill="#dbeafe"/>
+<text x="55" y="558" font-size="17" fill="#333">Deleted Objects</text>
+<rect x="38" y="535" width="228" height="35" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="295" y="235" font-size="25" fill="#333">Deleted Objects</text>
+<rect x="295" y="250" width="610" height="30" fill="#ffffff" stroke="#aaa"/>
+<text x="305" y="271" font-size="15" fill="#777">Filter</text>
+<rect x="295" y="290" width="610" height="35" fill="#eeeeee"/>
+<text x="310" y="313" font-size="15" fill="#333">Name</text>
+<text x="570" y="313" font-size="15" fill="#333">When Deleted</text>
+<text x="750" y="313" font-size="15" fill="#333">Last known parent</text>
+<rect x="295" y="335" width="610" height="38" fill="#0078d4"/>
+<circle cx="315" cy="347" r="6" fill="#f1d1ad"/>
+<path d="M305 365Q315 349 325 365Z" fill="#c2e5ff"/>
+<text x="335" y="360" font-size="17" fill="white">John Smith Test</text>
+<text x="570" y="360" font-size="15" fill="white">Today</text>
+<text x="750" y="360" font-size="15" fill="white">RecycleBin-Lab</text>
+<rect x="295" y="480" width="610" height="110" fill="#f4f4f4" stroke="#ddd"/>
+<text x="315" y="510" font-size="18" fill="#333">John Smith Test</text>
+<text x="315" y="543" font-size="16" fill="#555">Last known parent: RecycleBin-Lab</text>
+<text x="945" y="265" font-size="17" fill="#333">John Smith Test</text>
+<text x="945" y="305" font-size="18" fill="#0066a6">Restore</text>
+<text x="945" y="350" font-size="18" fill="#0066a6">Restore To...</text>
+<text x="945" y="395" font-size="18" fill="#0066a6">Locate Parent</text>
+<text x="945" y="440" font-size="18" fill="#0066a6">Properties</text>
+<rect x="935" y="278" width="225" height="43" rx="4" fill="none" stroke="#dc2626" stroke-width="3"/>
+<path d="M750 425L925 301" stroke="#dc2626" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<rect x="570" y="410" width="190" height="45" rx="7" fill="#dc2626"/>
+<text x="590" y="439" font-size="18" fill="white">Click Restore</text>
+  <rect x="30" y="630" width="1140" height="53" rx="8" fill="#dbeafe"/>
+  <text x="50" y="663" font-size="21" font-weight="600" fill="#174578">Open Deleted Objects, select the correct user, then click Restore.</text>
+  <text x="35" y="704" font-size="13" fill="#64748b">Illustrated training example | Fictional lab data | IT Administrator Tricks</text>
+</g>
+</svg>

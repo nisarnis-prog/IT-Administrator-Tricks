@@ -1,77 +1,47 @@
 <div align="center">
 
-# IT Tricks in 30 Seconds
+![IT Administrator Tricks](Assets/repository-header.svg)
 
-### Small Tips. Real IT Solutions.
-
-![Series](https://img.shields.io/badge/Series-IT%20Tricks-2563EB?style=for-the-badge)
-![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-16A34A?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-orange?style=for-the-badge)
-
-**Practical IT knowledge, one short episode at a time.**
+![Level](https://img.shields.io/badge/Level-Beginner%20Friendly-16a34a?style=flat-square)
+![Category](https://img.shields.io/badge/Category-IT%20Administration-0078d4?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)
 
 </div>
 
----
+## About
 
-## About This Series
+A collection of practical IT administration tips, troubleshooting techniques and easy-to-follow guides.
 
-IT Tricks in 30 Seconds is an educational series designed to help IT professionals, system administrators, IT support engineers and students learn practical IT administration techniques.
+Designed for IT support engineers, system administrators, infrastructure professionals and anyone learning IT.
 
-Each episode introduces a useful IT tip, followed by a detailed implementation guide that you can follow in your own lab environment.
+## Explore the Guides
 
-## Episode Library
+| Episode | Topic | Guide |
+|:---:|---|---|
+| 01 | **Active Directory Recycle Bin** - Recover deleted user accounts | [Open Guide](Episodes/EP01-AD-Recycle-Bin/README.md) |
 
-| Episode | Topic | Category | Guide |
-|:---:|---|---|---|
-| EP01 | Recover Deleted Active Directory Users | Windows Server / Active Directory | [Read Guide](Episodes/EP01-AD-Recycle-Bin/README.md) |
+More practical guides will be added to this repository.
 
-## Topics Covered
+## Topics
 
-- Active Directory
+- Active Directory and Group Policy
 - Windows Server
-- Group Policy
-- PowerShell
-- Microsoft 365
-- Microsoft Entra ID
+- Microsoft 365 and Entra ID
 - Microsoft Intune
-- Networking
-- IT Security
-- Troubleshooting
-- IT Automation
+- Networking and Security
+- PowerShell and Automation
+- IT Troubleshooting
 
-New episodes will be added to this repository.
-
-## Who Is This For?
-
-- IT Support Engineers
-- System Administrators
-- Infrastructure Engineers
-- IT Students
-- Beginners preparing for an IT career
-
-## About the Author
+## Connect
 
 **Nisar Muhammad**
 
-IT Infrastructure Professional and Technology Content Creator.
+[Instagram](https://www.instagram.com/nisarmohammed/) |
+[Professional Portfolio](https://nisarmuhammad.netlify.app/) |
+[GitHub](https://github.com/nisarnis-prog)
 
-Sharing practical knowledge about enterprise IT infrastructure, system administration, cloud technologies and automation.
+If you find these guides useful, consider starring this repository.
 
-- [Instagram](https://www.instagram.com/nisarmohammed/)
-- [GitHub](https://github.com/nisarnis-prog)
-- [Professional Portfolio](https://nisarmuhammad.netlify.app/)
+---
 
-## Support This Project
-
-If these guides help you, consider starring this repository and following the series.
-
-## Important
-
-Always test administrative procedures in a lab environment before implementing them in production.
-
-This is an independent educational project and is not affiliated with Microsoft.
-
-## License
-
-This repository is available under the [MIT License](LICENSE).
+[Disclaimer](DISCLAIMER.md) | [MIT License](LICENSE)

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <path d="M0 0L10 5L0 10Z" fill="#dc2626"/>
+  </marker>
+  <filter id="shadow">
+    <feDropShadow dx="0" dy="5" stdDeviation="8" flood-opacity=".15"/>
+  </filter>
+</defs>
+<rect width="1200" height="720" rx="16" fill="#eaf1f8"/>
+<rect width="1200" height="88" rx="16" fill="#102d4d"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="35" y="54" font-size="29" font-weight="700" fill="#ffffff">Lab exercise - Delete a dummy user</text>
+  <rect x="30" y="110" width="1140" height="500" rx="5" fill="#ffffff" filter="url(#shadow)"/>
+  <rect x="30" y="110" width="1140" height="35" fill="#f5f5f5"/>
+<text x="45" y="133" font-size="16" fill="#222">Active Directory Users and Computers</text>
+<text x="45" y="167" font-size="16" fill="#333">File</text>
+<text x="100" y="167" font-size="16" fill="#333">Action</text>
+<text x="175" y="167" font-size="16" fill="#333">View</text>
+<text x="235" y="167" font-size="16" fill="#333">Help</text>
+<rect x="30" y="180" width="1140" height="40" fill="#f3f3f3" stroke="#ddd"/>
+<g fill="#6b9cc6">
+<rect x="45" y="191" width="18" height="17" rx="2"/>
+<rect x="78" y="191" width="18" height="17" rx="2"/>
+<rect x="111" y="191" width="18" height="17" rx="2"/>
+</g>
+<g fill="#e5c45b">
+<rect x="155" y="191" width="20" height="16"/>
+<rect x="188" y="191" width="20" height="16"/>
+</g>
+<rect x="30" y="220" width="350" height="390" fill="#ffffff"/>
+<path d="M380 220V610" stroke="#a3a3a3"/>
+<g font-size="17" fill="#333">
+<text x="50" y="252">Active Directory Users and Computers</text>
+<text x="75" y="291">contoso.com</text>
+<text x="100" y="329">Builtin</text>
+<text x="100" y="367">Computers</text>
+<text x="100" y="405">Domain Controllers</text>
+<text x="100" y="443">Employees</text>
+<text x="100" y="481">RecycleBin-Lab</text>
+<text x="100" y="519">Users</text>
+</g>
+<g fill="#e5c45b" stroke="#b9a045">
+<rect x="77" y="315" width="17" height="13"/>
+<rect x="77" y="353" width="17" height="13"/>
+<rect x="77" y="391" width="17" height="13"/>
+<rect x="77" y="429" width="17" height="13"/>
+<rect x="77" y="467" width="17" height="13"/>
+<rect x="77" y="505" width="17" height="13"/>
+</g>
+<rect x="385" y="220" width="785" height="35" fill="#f5f5f5"/>
+<text x="400" y="243" font-size="16" fill="#333">Name</text>
+<text x="800" y="243" font-size="16" fill="#333">Type</text>
+<text x="970" y="243" font-size="16" fill="#333">Description</text><rect x="95" y="458" width="190" height="34" fill="#dbeafe" opacity=".6"/>
+<rect x="390" y="270" width="770" height="35" fill="#0078d4"/>
+<circle cx="412" cy="280" r="6" fill="#f1d1ad"/>
+<path d="M402 298Q412 282 422 298Z" fill="#c2e5ff"/>
+<text x="435" y="293" font-size="18" fill="white">John Smith Test</text>
+<text x="800" y="293" font-size="17" fill="white">User</text>
+<rect x="560" y="305" width="300" height="250" fill="#fafafa" stroke="#999" filter="url(#shadow)"/>
+<g font-size="17" fill="#333">
+<text x="580" y="335">Add to a group...</text>
+<text x="580" y="373">Disable Account</text>
+<text x="580" y="411">Reset Password...</text>
+<text x="580" y="449">Move...</text>
+<text x="580" y="487">Delete</text>
+<text x="580" y="535">Properties</text>
+</g>
+<rect x="566" y="463" width="288" height="36" fill="#dbeafe" opacity=".5"/>
+<rect x="566" y="463" width="288" height="36" fill="none" stroke="#dc2626" stroke-width="3"/>
+<path d="M1020 470L868 480" fill="none" stroke="#dc2626" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="920" y="440" font-size="18" font-weight="700" fill="#dc2626">Test user only!</text>
+  <rect x="30" y="630" width="1140" height="53" rx="8" fill="#dbeafe"/>
+  <text x="50" y="663" font-size="21" font-weight="600" fill="#174578">In AD Users and Computers, right-click the dummy user and select Delete.</text>
+  <text x="35" y="704" font-size="13" fill="#64748b">Illustrated training example | Fictional lab data | IT Administrator Tricks</text>
+</g>
+</svg>

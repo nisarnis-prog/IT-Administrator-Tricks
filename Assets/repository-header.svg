@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#071a35"/>
+    <stop offset="1" stop-color="#123d70"/>
+  </linearGradient>
+  <linearGradient id="accent">
+    <stop stop-color="#38bdf8"/>
+    <stop offset="1" stop-color="#34d399"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="310" rx="20" fill="url(#bg)"/>
+<g opacity=".13" stroke="#8acaff" fill="none">
+  <circle cx="1080" cy="50" r="150"/>
+  <circle cx="1080" cy="50" r="190"/>
+  <circle cx="1080" cy="50" r="230"/>
+  <path d="M0 260H1200M0 280H1200"/>
+</g>
+<rect x="48" y="42" width="75" height="6" rx="3" fill="url(#accent)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="48" y="107" font-size="49" font-weight="700" fill="#ffffff">IT Administrator Tricks</text>
+  <text x="50" y="154" font-size="23" fill="#9bdcff">Practical IT solutions. Explained simply.</text>
+  <text x="50" y="200" font-size="19" fill="#dceafa">Active Directory | Windows Server | Microsoft 365</text>
+  <text x="50" y="230" font-size="19" fill="#dceafa">Networking | Security | Automation</text>
+  <text x="50" y="280" font-size="17" fill="#67e8b5">By Nisar Muhammad</text>
+</g>
+<g transform="translate(965 95)">
+  <rect width="145" height="100" rx="9" fill="#0a203d" stroke="#6ccfff" stroke-width="3"/>
+  <path d="M23 28L44 48L23 68M58 68H109" stroke="#6ee7b7" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M72 100V120M40 120H105" stroke="#6ccfff" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
