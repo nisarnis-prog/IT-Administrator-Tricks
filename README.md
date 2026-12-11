@@ -19,6 +19,7 @@ Designed for IT support engineers, system administrators, infrastructure profess
 | Episode | Topic | Guide |
 |:---:|---|---|
 | 01 | **Active Directory Recycle Bin** - Recover deleted user accounts | [Open Guide](Episodes/EP01-AD-Recycle-Bin/README.md) |
+| 02 | **Windows Server File Auditing** - Find who deleted a shared file | [Open Guide](Episodes/EP02-File-Server-Auditing/README.md) |
 
 More practical guides will be added to this repository.
 
