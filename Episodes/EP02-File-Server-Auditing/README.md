@@ -7,7 +7,7 @@
 ![Level](https://img.shields.io/badge/Level-Beginner%20Friendly-16a34a)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20Server-0078d4)
 ![Guide](https://img.shields.io/badge/Guide-Free%20PDF-orange)
-![Pages](https://img.shields.io/badge/Pages-14-blue)
+![Pages](https://img.shields.io/badge/Pages-34-blue)
 
 Identify deleted files, the user account used,
 and the time of deletion using Windows Server
