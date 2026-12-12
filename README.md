@@ -20,6 +20,7 @@ Designed for IT support engineers, system administrators, infrastructure profess
 |:---:|---|---|
 | 01 | **Active Directory Recycle Bin** - Recover deleted user accounts | [Open Guide](Episodes/EP01-AD-Recycle-Bin/README.md) |
 | 02 | **Windows Server File Auditing** - Find who deleted a shared file | [Open Guide](Episodes/EP02-File-Server-Auditing/README.md) |
+| 03 | **Windows Server Shadow Copies** - Recover deleted shared files | [Open Guide](Episodes/EP03-Recover-Deleted-Shared-Files/README.md) |
 
 More practical guides will be added to this repository.
 
@@ -46,20 +47,3 @@ If you find these guides useful, consider starring this repository.
 ---
 
 [Disclaimer](DISCLAIMER.md) | [MIT License](LICENSE)
-
-<!-- EP03-START -->
-
-## Recover Deleted Shared Files Using Shadow Copies
-
-Accidentally deleted a file from a network shared folder?
-
-Learn how to configure Windows Server Shadow Copies
-and recover deleted files using Previous Versions.
-
-**Free 15-page beginner-friendly PDF guide.**
-
-- [View Episode Guide](Episodes/EP03-Recover-Deleted-Shared-Files/README.md)
-- [Read PDF Online](https://github.com/nisarnis-prog/IT-Administrator-Tricks/blob/main/Episodes/EP03-Recover-Deleted-Shared-Files/Windows-Server-Shadow-Copies-Guide.pdf)
-- [Download Free PDF](https://raw.githubusercontent.com/nisarnis-prog/IT-Administrator-Tricks/main/Episodes/EP03-Recover-Deleted-Shared-Files/Windows-Server-Shadow-Copies-Guide.pdf)
-
-<!-- EP03-END -->
