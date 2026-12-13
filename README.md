@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ![IT Administrator Tricks](Assets/repository-header.svg)
 
@@ -21,6 +21,7 @@ Designed for IT support engineers, system administrators, infrastructure profess
 | 01 | **Active Directory Recycle Bin** - Recover deleted user accounts | [Open Guide](Episodes/EP01-AD-Recycle-Bin/README.md) |
 | 02 | **Windows Server File Auditing** - Find who deleted a shared file | [Open Guide](Episodes/EP02-File-Server-Auditing/README.md) |
 | 03 | **Windows Server Shadow Copies** - Recover deleted shared files | [Open Guide](Episodes/EP03-Recover-Deleted-Shared-Files/README.md) |
+| 04 | **AD Home Folder Automation** - Automatically provision personal network drives | [Open Guide](Episodes/EP04-AD-Home-Folder-Automation/README.md) |
 
 More practical guides will be added to this repository.
 
@@ -47,3 +48,4 @@ If you find these guides useful, consider starring this repository.
 ---
 
 [Disclaimer](DISCLAIMER.md) | [MIT License](LICENSE)
+
