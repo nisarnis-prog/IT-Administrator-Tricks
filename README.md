@@ -22,6 +22,7 @@ Designed for IT support engineers, system administrators, infrastructure profess
 | 02 | **Windows Server File Auditing** - Find who deleted a shared file | [Open Guide](Episodes/EP02-File-Server-Auditing/README.md) |
 | 03 | **Windows Server Shadow Copies** - Recover deleted shared files | [Open Guide](Episodes/EP03-Recover-Deleted-Shared-Files/README.md) |
 | 04 | **AD Home Folder Automation** - Automatically provision personal network drives | [Open Guide](Episodes/EP04-AD-Home-Folder-Automation/README.md) |
+| 05 | **Windows Display Language and Keyboard Management** - Restore English and configure US input | [Read PDF](Episodes/EP05-Windows-Display-Language/Windows-Display-Language-and-Keyboard-Management-Guide.pdf) · [Download PDF](https://raw.githubusercontent.com/nisarnis-prog/IT-Administrator-Tricks/main/Episodes/EP05-Windows-Display-Language/Windows-Display-Language-and-Keyboard-Management-Guide.pdf) · [Scripts](Episodes/EP05-Windows-Display-Language/Scripts) |
 
 More practical guides will be added to this repository.
 
