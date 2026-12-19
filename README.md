@@ -23,6 +23,7 @@ Designed for IT support engineers, system administrators, infrastructure profess
 | 03 | **Windows Server Shadow Copies** - Recover deleted shared files | [Open Guide](Episodes/EP03-Recover-Deleted-Shared-Files/README.md) |
 | 04 | **AD Home Folder Automation** - Automatically provision personal network drives | [Open Guide](Episodes/EP04-AD-Home-Folder-Automation/README.md) |
 | 05 | **Windows Display Language and Keyboard Management** - Restore English and configure US input | [Read PDF](Episodes/EP05-Windows-Display-Language/Windows-Display-Language-and-Keyboard-Management-Guide.pdf) · [Download PDF](https://raw.githubusercontent.com/nisarnis-prog/IT-Administrator-Tricks/main/Episodes/EP05-Windows-Display-Language/Windows-Display-Language-and-Keyboard-Management-Guide.pdf) · [Scripts](Episodes/EP05-Windows-Display-Language/Scripts) |
+| 06 | **Windows File Server Shared File Lock Management** - Identify who opened a file and safely release its SMB handle | [Open Guide](Episodes/EP06-Shared-File-Lock-Management/README.md) |
 
 More practical guides will be added to this repository.
 
