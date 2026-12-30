@@ -54,10 +54,8 @@ can help achieve this when licensing requirements are met.
 
 ## Download the Configuration Guide
 
-**PDF Guide: Releasing Soon**
-
-A concise, illustrated, step-by-step configuration guide
-will be available here shortly.
+- [Read PDF Online](Microsoft-365-Shared-Mailbox-Offboarding-Guide.pdf)
+- [Download Free PDF](https://raw.githubusercontent.com/nisarnis-prog/IT-Administrator-Tricks/main/Episodes/EP07-Shared-Mailbox-Offboarding/Microsoft-365-Shared-Mailbox-Offboarding-Guide.pdf)
 
 ## Official Microsoft Documentation
 
