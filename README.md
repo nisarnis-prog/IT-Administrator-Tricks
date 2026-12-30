@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![IT Administrator Tricks](Assets/repository-header.svg)
 
@@ -24,6 +24,7 @@ Designed for IT support engineers, system administrators, infrastructure profess
 | 04 | **AD Home Folder Automation** - Automatically provision personal network drives | [Open Guide](Episodes/EP04-AD-Home-Folder-Automation/README.md) |
 | 05 | **Windows Display Language and Keyboard Management** - Restore English and configure US input | [Read PDF](Episodes/EP05-Windows-Display-Language/Windows-Display-Language-and-Keyboard-Management-Guide.pdf) · [Download PDF](https://raw.githubusercontent.com/nisarnis-prog/IT-Administrator-Tricks/main/Episodes/EP05-Windows-Display-Language/Windows-Display-Language-and-Keyboard-Management-Guide.pdf) · [Scripts](Episodes/EP05-Windows-Display-Language/Scripts) |
 | 06 | **Windows File Server Shared File Lock Management** - Identify who opened a file and safely release its SMB handle | [Open Guide](Episodes/EP06-Shared-File-Lock-Management/README.md) |
+| 07 | **Microsoft 365 Employee Offboarding - Shared Mailbox** - Preserve business emails and reuse eligible licenses | [Open Guide](Episodes/EP07-Shared-Mailbox-Offboarding/README.md) - PDF Releasing Soon |
 
 More practical guides will be added to this repository.
 
@@ -52,10 +53,3 @@ If you find these guides useful, consider starring this repository.
 [Disclaimer](DISCLAIMER.md) | [MIT License](LICENSE)
 
 
-### Microsoft 365 Employee Offboarding - Shared Mailbox
-
-Learn how to preserve a departing employee's mailbox
-and safely release an eligible Microsoft 365 license.
-
-- [View Configuration Overview](Episodes/EP07-Shared-Mailbox-Offboarding/README.md)
-- **PDF Guide: Releasing Soon**
