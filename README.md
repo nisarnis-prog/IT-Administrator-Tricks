@@ -51,3 +51,11 @@ If you find these guides useful, consider starring this repository.
 
 [Disclaimer](DISCLAIMER.md) | [MIT License](LICENSE)
 
+
+### Microsoft 365 Employee Offboarding - Shared Mailbox
+
+Learn how to preserve a departing employee's mailbox
+and safely release an eligible Microsoft 365 license.
+
+- [View Configuration Overview](Episodes/EP07-Shared-Mailbox-Offboarding/README.md)
+- **PDF Guide: Releasing Soon**
