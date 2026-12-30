@@ -3,6 +3,12 @@
 
 **Author:** Nisar Muhammad
 
+## Download the Configuration Guide
+
+- [Read PDF Online](Microsoft-365-Shared-Mailbox-Offboarding-Guide.pdf)
+- [Download Free PDF](https://raw.githubusercontent.com/nisarnis-prog/IT-Administrator-Tricks/main/Episodes/EP07-Shared-Mailbox-Offboarding/Microsoft-365-Shared-Mailbox-Offboarding-Guide.pdf)
+
+
 Part of the IT Administrator Tricks series.
 
 ## Overview
@@ -51,11 +57,6 @@ can help achieve this when licensing requirements are met.
 - Full Access does not automatically grant sending permissions.
 - License removal does not automatically reduce subscription billing.
 - Shared mailbox conversion is not an independent backup.
-
-## Download the Configuration Guide
-
-- [Read PDF Online](Microsoft-365-Shared-Mailbox-Offboarding-Guide.pdf)
-- [Download Free PDF](https://raw.githubusercontent.com/nisarnis-prog/IT-Administrator-Tricks/main/Episodes/EP07-Shared-Mailbox-Offboarding/Microsoft-365-Shared-Mailbox-Offboarding-Guide.pdf)
 
 ## Official Microsoft Documentation
 
